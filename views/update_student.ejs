@@ -1,0 +1,35 @@
+<%- include('base/header.ejs') %>
+
+
+<div class="alert alert-primary">
+    <h3>Add new Student</h3>
+</div>
+
+<div class="container">
+    <form action="/update_student/<%= record._id %>" method="post">
+  <div class="mb-3">
+    <label  class="form-label">Enter Your Name</label>
+    <input type="text" name="name" class="form-control"value="<%= record.name%>" />
+  </div>
+   <div class="mb-3">
+    <label  class="form-label">Enter Your Email</label>
+    <input type="text" name="email" class="form-control"value="<%= record.email%>" />
+  </div>
+   <div class="mb-3">
+    <label  class="form-label">Enter Your City</label>
+    <input type="text" name="city" class="form-control"value="<%= record.city%>" />
+  </div>
+   <div class="mb-3">
+    <label  class="form-label">Enter Your Contact</label>
+    <input type="text" name="contact" class="form-control" value="<%= record.contact%>" />
+  </div>
+
+
+  <button type="submit" class="btn btn-primary">Submit</button>
+</form>
+</div>
+
+
+
+
+<%- include('base/footer.ejs') %>
